@@ -1,0 +1,5 @@
+requests>=2.31
+boto3>=1.28
+pyspark>=3.5
+psycopg2-binary>=2.9
+apache-airflow>=2.7

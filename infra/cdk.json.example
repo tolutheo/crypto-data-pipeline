@@ -1,0 +1,24 @@
+{
+  "app": "python3 app.py",
+  "context": {
+    "@aws-cdk/aws-lambda:recognizeLayerVersion": true,
+    "@aws-cdk/core:stackRelativeExports": true,
+
+    "vpcId": "vpc-xxxxxxxxx",
+    "subnetId": "subnet-xxxxxxxxx",
+    "subnetAz": "us-east-1a",
+    "redshiftSecurityGroupId": "sg-xxxxxxxxx",
+
+    "redshiftDb": "btcdb",
+    "redshiftAdminUser": "admin",
+    "redshiftAdminPassword": "YOUR_SECURE_PASSWORD_HERE",
+    "redshiftNamespace": "btc-pipeline-ns",
+    "redshiftWorkgroup": "btc-pipeline-wg",
+    "redshiftBaseCapacity": 8,
+
+    "rawExpiryDays": 90,
+    "glueWorkerCount": 2,
+    "scheduleHour": "1",
+    "scheduleMinute": "0"
+  }
+}

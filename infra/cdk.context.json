@@ -1,0 +1,34 @@
+{
+  "vpc-provider:account=044024141789:filter.vpc-id=vpc-d14792b8:region=eu-north-1:returnAsymmetricSubnets=true": {
+    "vpcId": "vpc-d14792b8",
+    "vpcCidrBlock": "172.31.0.0/16",
+    "ownerAccountId": "044024141789",
+    "availabilityZones": [],
+    "subnetGroups": [
+      {
+        "name": "Public",
+        "type": "Public",
+        "subnets": [
+          {
+            "subnetId": "subnet-a7f73dce",
+            "cidr": "172.31.16.0/20",
+            "availabilityZone": "eu-north-1a",
+            "routeTableId": "rtb-1d469274"
+          },
+          {
+            "subnetId": "subnet-0e02f775",
+            "cidr": "172.31.32.0/20",
+            "availabilityZone": "eu-north-1b",
+            "routeTableId": "rtb-1d469274"
+          },
+          {
+            "subnetId": "subnet-8a1e09c0",
+            "cidr": "172.31.0.0/20",
+            "availabilityZone": "eu-north-1c",
+            "routeTableId": "rtb-1d469274"
+          }
+        ]
+      }
+    ]
+  }
+}

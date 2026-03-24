@@ -1,0 +1,26 @@
+# CDK
+infra/cdk.json
+infra/cdk.out/
+infra/.cdk.staging/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+
+# Lambda bundled dependencies
+lambda/*.dist-info/
+lambda/requests/
+lambda/urllib3/
+lambda/charset_normalizer/
+lambda/certifi/
+lambda/idna/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
